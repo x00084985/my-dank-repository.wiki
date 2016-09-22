@@ -13,7 +13,7 @@ An international standard for the evaluation of software quality would defined b
 
 Software quality as an initial idea can be quite clear at surface value, but when it comes to implementation the devil is very much so in the detail. David Garvin sums this idea up accurately: "Quality is an unusually slipper concept, easy to visualise and yet exasperatingly difficult to define." (David Garvin, 1988).
 
-![DANK](http://img11.deviantart.net/76a9/i/2012/215/3/a/don__t_do_drugs_by_cgsomnium-d59qwcs.jpg)
+![DANK](https://pics.onsizzle.com/dicks-out-for-harambe-dicksoutforharambe-3070717.png)
 
 
 
